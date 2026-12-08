@@ -14,9 +14,18 @@ I focus on practical, auditable, production-minded engineering.
 
 ---
 
-## Featured Project
+## Featured Projects
 
-### [Willow & Comb](https://github.com/gamzeozgul/willow-and-comb) - booking system for a fictional salon
+### [lead-followup](https://github.com/gamzeozgul/lead-followup) — n8n lead capture with human approval
+Form/webhook → Google Sheets → Gemini draft reply → Telegram **Send / Don't send** → Gmail only after a human clicks.
+
+- Idempotent writes (no duplicate leads / double emails)
+- Structured LLM JSON + safe fallback when the model fails
+- Error path notifies the owner; actions never auto-fire to the customer
+
+**Tech:** n8n, Google Sheets, Gemini, Telegram, Gmail
+
+### [Willow & Comb](https://github.com/gamzeozgul/willow-and-comb) — booking system for a fictional salon
 One-page booking site on Google Apps Script, a Google Sheet as the owner's back office, and n8n for salon notifications, next-day reminders and review requests.
 
 - Lock + re-check so two people cannot take the same slot
@@ -26,6 +35,13 @@ One-page booking site on Google Apps Script, a Google Sheet as the owner's back 
 - 39 automated tests, including the n8n Code nodes
 
 **Tech:** JavaScript, Google Apps Script, Google Sheets, n8n, Gmail
+
+---
+
+## Live AI agents (demo links)
+
+- **ShineWagon booking assistant** — mobile detailing quotes from a Sheets price list, collect details, hand off to book. [Live demo](https://zhzerax8oxrc.run.agentplace.io/)
+- **Andean Ridge Adventures** — Cusco tour catalog agent (Agent Games): pick a trek/day tour, card with From price, Enquire / Book. Concept brand, not affiliated with the operator. [Live demo](https://pi3rwuwbanzi.run.agentplace.io/)
 
 ---
 
@@ -39,11 +55,7 @@ One-page booking site on Google Apps Script, a Google Sheet as the owner's back 
 
 ---
 
-## Selected Projects
-
-### [n8n Lead Generator](https://github.com/gamzeozgul/n8n-lead-generator)
-Full-stack lead discovery system using Overpass API with normalization, deduplication, and dashboard interface.
-**Tech:** TypeScript, Next.js, n8n
+## Other projects
 
 ### [n8n Lead Enrichment & CRM Sync](https://github.com/gamzeozgul/n8n-lead-enrichment-crm)
 Automated lead scoring and CRM synchronization workflow with conditional routing and notifications.
@@ -51,8 +63,8 @@ Automated lead scoring and CRM synchronization workflow with conditional routing
 ### [n8n E-commerce Order Notification](https://github.com/gamzeozgul/n8n-ecommerce-order-notification)
 Automated order processing workflow with HTML email notifications and structured logging.
 
-### AI booking assistant (live demo)
-Chat agent that quotes from a Google Sheets price list, books calendar slots and emails customer and team, backed by an Apps Script API I wrote (idempotent bookings, retries, 33 tests). Demo: https://zhzerax8oxrc.run.agentplace.io/
+### [n8n Lead Generator](https://github.com/gamzeozgul/n8n-lead-generator)
+Earlier portfolio piece: Overpass API lead discovery with normalization, dedupe, and a small dashboard. Stronger recent work is lead-followup and Willow.
 
 ---
 
@@ -63,7 +75,7 @@ Merged contributions to [express-rate-limit](https://github.com/express-rate-lim
 
 ## Background
 
-**Oracle BI Consultant (2017-2019)**
+**Oracle BI Consultant (2017-2019)**  
 Enterprise dashboards, advanced SQL reporting, performance-focused query development
 
 **Freelance Software & Data Work (2012-Present)**
@@ -78,5 +90,7 @@ Open to junior / entry-level roles in:
 - Backend Development
 - SQL-heavy Data / Operations
 
-📍 Istanbul
+**Currently learning:** Python · LLM APIs · RAG (building small agents)
+
+📍 Istanbul (UTC+3)  
 🌍 Open to Remote & Relocation
